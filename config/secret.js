@@ -1,0 +1,1 @@
+export const DB_PASSWORD = 'K8mP2vX9qR4wL7nZ';
